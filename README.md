@@ -11,20 +11,20 @@ Open either `.json` file directly in **[millora3d.com/studio](https://millora3d.
 
 | Sample Folder | Cabinet Type | Overall Size (`in` / `mm`) | Nested `48"×96"` (`3/4"`) Sheets | Included Files | Live Editable Designer |
 |---|---|---|---|---|---|
-| [`01-master-wardrobe-4x8/`](./01-master-wardrobe-4x8/) | Master Built-In Wardrobe (White Oak carcass + Matte White fronts + 2 fluted glass doors + 4 drawers) | `94 1/2" W × 94 1/2" H × 23 5/8" D` (`2400 × 2400 × 600 mm`) | **6 Carcass** (`80%`) + **3 Fronts** (`52%`) + **2 Outsourced Glass Doors** (`47` wood panels) | 10-Layer `.dxf`, 3-Section `.csv`, HD 3D `.png`, 2D Cut Diagram `.png`, `.json` | [Wardrobe Designer →](https://millora3d.com/wardrobe-designer) |
-| [`02-hollow-coffee-bar-sideboard-4x8/`](./02-hollow-coffee-bar-sideboard-4x8/) | Hollow Open-Side Coffee Bar Sideboard (Walnut carcass + Matte White fronts + 4 fluted glass upper doors + open pass-through counter) | `86 5/8" W × 92 1/2" H × 17 11/16" D` (`2200 × 2350 × 450 mm`) | **5 Carcass** (`75%`) + **2 Fronts** (`44%`) + **4 Outsourced Glass Doors** (`40` wood panels) | 10-Layer `.dxf`, 3-Section `.csv`, HD 3D `.png`, 2D Cut Diagram `.png`, `.json` | [Coffee Bar Designer →](https://millora3d.com/coffee-bar-sideboard-designer) |
+| [`wardrobe-4x8-cnc-10layer.dxf`](./wardrobe-4x8-cnc-10layer.dxf) | Master Built-In Wardrobe (White Oak carcass + Matte White fronts + 2 fluted glass doors + 4 drawers) | `94 1/2" W × 94 1/2" H × 23 5/8" D` (`2400 × 2400 × 600 mm`) | **6 Carcass** (`80%`) + **3 Fronts** (`52%`) + **2 Outsourced Glass Doors** (`47` wood panels) | 10-Layer `.dxf`, 3-Section `.csv`, HD 3D `.png`, 2D Cut Diagram `.png`, `.json` | [Wardrobe Designer →](https://millora3d.com/wardrobe-designer) |
+| [`coffee-bar-4x8-cnc-10layer.dxf`](./coffee-bar-4x8-cnc-10layer.dxf) | Hollow Open-Side Coffee Bar Sideboard (Walnut carcass + Matte White fronts + 4 fluted glass upper doors + open pass-through counter) | `86 5/8" W × 92 1/2" H × 17 11/16" D` (`2200 × 2350 × 450 mm`) | **5 Carcass** (`75%`) + **2 Fronts** (`44%`) + **4 Outsourced Glass Doors** (`40` wood panels) | 10-Layer `.dxf`, 3-Section `.csv`, HD 3D `.png`, 2D Cut Diagram `.png`, `.json` | [Coffee Bar Designer →](https://millora3d.com/coffee-bar-sideboard-designer) |
 
 ---
 
 ## Visual Preview
 
-### 1. Master Built-In Wardrobe (`01-master-wardrobe-4x8`)
-![Master Built-In Wardrobe 3D Render](./01-master-wardrobe-4x8/wardrobe-4x8-3d-render.png)
-![Master Built-In Wardrobe 4x8 Cut Diagram](./01-master-wardrobe-4x8/wardrobe-4x8-cut-diagram.png)
+### 1. Master Built-In Wardrobe (`94 1/2" × 94 1/2" × 23 5/8"`)
+![Master Built-In Wardrobe 3D Render](./wardrobe-4x8-3d-render.png)
+![Master Built-In Wardrobe 4x8 Cut Diagram](./wardrobe-4x8-cut-diagram.png)
 
-### 2. Hollow Open-Side Coffee Bar Sideboard (`02-hollow-coffee-bar-sideboard-4x8`)
-![Hollow Coffee Bar Sideboard 3D Render](./02-hollow-coffee-bar-sideboard-4x8/coffee-bar-4x8-3d-render.png)
-![Hollow Coffee Bar Sideboard 4x8 Cut Diagram](./02-hollow-coffee-bar-sideboard-4x8/coffee-bar-4x8-cut-diagram.png)
+### 2. Hollow Open-Side Coffee Bar Sideboard (`86 5/8" × 92 1/2" × 17 11/16"`)
+![Hollow Coffee Bar Sideboard 3D Render](./coffee-bar-4x8-3d-render.png)
+![Hollow Coffee Bar Sideboard 4x8 Cut Diagram](./coffee-bar-4x8-cut-diagram.png)
 
 ---
 
